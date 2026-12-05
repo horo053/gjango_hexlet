@@ -125,3 +125,13 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+
+# django_hexlet/settings.py
+# Добавьте после определения TEMPLATES.
+TEMPLATES[0]["DIRS"] = [BASE_DIR / "templates"]
+
+
+# django_hexlet/settings.py
+# Добавьте после определения INSTALLED_APPS.
+INSTALLED_APPS.append("django_hexlet")
